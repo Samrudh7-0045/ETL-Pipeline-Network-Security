@@ -5,4 +5,12 @@ pymongo
 certifi
 scikit_learn
 dill
-pyaml 
+pyaml
+mlflow
+dagshub
+gql<4
+graphql-core>=3.2,<3.3
+fastapi
+uvicorn
+python-multipart
+jinja2
